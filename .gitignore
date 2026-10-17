@@ -1,5 +1,8 @@
 # Compiled class files
 *.class
+MinecraftServerForTests/
+.agents/
+
 # Log files
 *.log
 deploy.sh
